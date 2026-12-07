@@ -1,0 +1,6 @@
+{
+  "name": "মেসার্স আব্দুল্লাহ ট্রেডার্স",
+  "description": "আধুনিক দোকান ব্যবস্থাপনা ও ডিজিটাল হিসাব খাতা — মেসার্স আব্দুল্লাহ ট্রেডার্স",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
